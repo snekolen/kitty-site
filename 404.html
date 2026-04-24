@@ -1,3 +1,36 @@
-<body>
-    
+<body id = "404">
+    <head>
+    <style>
+        body {
+            text-align: center;
+            height: 100vh;           /* Required for vertical centering in full screen */
+        }
+
+        #nav-bar ul {
+            display: flex;
+            justify-content: flex-end;
+            list-style: none; /* Optional: removes bullets */
+            padding: 0; 
+        }
+        #nav-bar li {
+             padding-left: 40px;
+             padding-right: 40px;
+        }
+        h1 { color: navy; }
+        p { font-size: 16px; }
+        img {
+            width: 40vw; /* or 100% for responsive */
+            aspect-ratio: 1 / 0.8;
+            object-fit: cover;
+            object-position: center; /* optional: centers the crop */
+            }
+    </style>
+    </head>
+
+    <h1>404: Evil Larry's Den</h1>
+    <img src = "https://preview.redd.it/why-is-larry-so-evil-v0-tsrsu7d774hf1.jpeg?width=950&format=pjpg&auto=webp&s=601d30f7a23d0656edc16bbbe5d19411d1d065bf" />
+    <p>Oh no!  You have stumbled into the Evil One's den :'( <br />
+        Click the escape rope to go back home.
+    </p>
+    <a href = "/"><button>Escape Rope</button></a>
 </body>

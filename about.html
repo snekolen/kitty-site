@@ -1,3 +1,56 @@
 <body>
-    
+    <head>
+    <style>
+        body {
+            text-align: center;
+                     /* Required for vertical centering in full screen */
+        }
+
+        #nav-bar ul {
+            display: flex;
+            justify-content: flex-end;
+            list-style: none; /* Optional: removes bullets */
+            padding: 0; 
+        }
+
+        #nav-bar li {
+             padding-left: 40px;
+             padding-right: 40px;
+        }
+        #about-list ul {
+            padding-bottom: 6vh;
+        }
+        
+        h1 { color: navy; }
+        p { font-size: 16px; padding-left: 5vw; padding-right: 5vw; }
+        img {
+            width: 40vw; /* or 100% for responsive */
+            aspect-ratio: 1 / 0.8;
+            object-fit: cover;
+            object-position: center; /* optional: centers the crop */
+            }
+    </style>
+    </head>
+    <nav id = "nav-bar">
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact-me">Contact</a></li>
+        </ul>
+    </nav>
+    <h1>About Me</h1>
+    <img src = "https://i.imgur.com/dxstLLl.jpeg"/>
+    <p>My name is Kitty and my oversized servant (I meant owner) made this site for me to show the world how amazing I am. <br>
+        I was born in College Station, TX on October 31, 2024, and was adopted by a couple when I was one month old.  While in 
+        my owners' custody, I spend my days tossing around mommy's scrunchies, cuddling humans, and fighting off dogs.  Here 
+        are some facts about me:
+    </p>
+    <ul style = "list-style: none" id = "about-list">
+        <li><b>Breed:</b> American Shorthair</li>
+        <li><b>Gender:</b> Female</li>
+        <li><b>Birthday:</b> October 31</li>
+        <li><b>Likes:</b> Humans, beef, chicken, scrunchies, fries, yarn</li>
+        <li><b>Dislikes:</b> Dogs, fish, roaches, Evil Larry</li>
+        <li><b>Fun fact:</b> I have a perfect win-loss streak of 25-0 in Muy Thai</li>
+    </ul>
 </body>

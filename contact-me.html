@@ -1,3 +1,42 @@
 <body>
-    
+    <head>
+    <style>
+        body {
+            text-align: center;
+            height: 100vh;           /* Required for vertical centering in full screen */
+        }
+        nav {
+           align-items: end;
+        }
+        #nav-bar ul {
+            display: flex;
+            justify-content: flex-end;
+            list-style: none; /* Optional: removes bullets */
+            padding: 0; 
+        }
+        #nav-bar li {
+             padding-left: 40px;
+             padding-right: 40px;
+        }
+        h1 { color: navy; }
+        p { font-size: 16px; }
+        img {
+            width: 40vw; /* or 100% for responsive */
+            aspect-ratio: 1 / 0.8;
+            object-fit: cover;
+            object-position: center; /* optional: centers the crop */
+            }
+    </style>
+    </head>
+
+    <nav id = "nav-bar">
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact-me">Contact</a></li>
+        </ul>
+    </nav>
+    <h1>Contact</h1>
+    <img src = "https://i.imgur.com/56LRZdd.jpeg"/>
+    <p>I have no social media.  <a href="/404">Click off</a> you nosy human >:(</p>
 </body>
